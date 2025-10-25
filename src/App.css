@@ -1,0 +1,695 @@
+/* ============================================================
+   Kindly.fit v9 | Premium Yet Human Design Language
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.cdnfonts.com/css/primera-signature');
+@import url('https://fonts.cdnfonts.com/css/motterdam');
+@font-face {
+  font-family: 'Motterdam';
+  src: url('./assets/fonts/Motterdam.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+/* === COLOR SYSTEM === */
+:root {
+  --navy: #1f2d5a;
+  --mint: #6cd0d0;
+  --peach: #ffbd59;
+  --coral: #dd3162;
+  --bg-light: #f4f7fb;
+  --text-dark: #0b1221;
+}
+
+/* === RESET === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* === HERO SECTION === */
+.hero-app {
+  background: radial-gradient(circle at 20% 40%, var(--mint) 0%, var(--navy) 80%);
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px 120px;
+}
+.hero-grid {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.hero-copy h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 46px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.hero-copy .subtitle {
+  font-size: 18px;
+  opacity: 0.9;
+  max-width: 620px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.hero-cta {
+  background: linear-gradient(135deg, var(--mint), var(--navy));
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 10px;
+  border: none;
+  margin-top: 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.hero-cta:hover {
+  transform: translateY(-3px);
+  opacity: 0.9;
+}
+
+/* === HERO BRAND (Logo + Name above headline) === */
+.brand-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.hero-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(31, 45, 90, 0.15);
+}
+
+.brand-name {
+  font-family: "Poppins", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* === HERO CTA (More contrast against gradient background) === */
+.hero-cta {
+  background: linear-gradient(135deg, var(--peach), var(--coral));
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 12px;
+  border: none;
+  margin-top: 24px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(221, 49, 98, 0.25);
+  transition: all 0.25s ease;
+}
+
+.hero-cta:hover {
+  transform: translateY(-3px);
+  opacity: 0.95;
+}
+
+/* Optional: Smooth fade-up animation for the brand */
+.brand-hero,
+.hero-copy h1,
+.hero-copy p,
+.hero-cta {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* === FLOW SECTION (STEPS) === */
+.flow {
+  background: #fff;
+  padding: 70px 16px 50px;
+}
+.flow-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 140px 1fr 140px 1fr;
+  align-items: center;
+  gap: 10px;
+}
+.flow-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 26px rgba(31, 45, 90, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+.flow-card h3 {
+  color: var(--navy);
+  margin: 4px 0;
+  font-weight: 600;
+}
+.flow-card p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.flow-arrow {
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.flow-arrow svg {
+  width: 100%;
+  height: 24px;
+}
+
+/* === UNIFIED PANEL === */
+.unified-panel {
+  background: #fff;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  border-radius: 18px;
+  box-shadow: 0 12px 36px rgba(31, 45, 90, 0.08);
+  max-width: 900px;
+  margin: 60px auto 90px;
+  padding: 30px;
+}
+
+/* === POSTCARD SECTION === */
+.postcard {
+  position: relative;
+  border: 1.5px dashed rgba(31, 45, 90, 0.28);
+  border-radius: 16px;
+  padding: 20px;
+  background: linear-gradient(180deg, #fff, #fbfcff);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+.postcard-stamp {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, var(--mint), var(--navy));
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+}
+.postcard-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 10px;
+}
+/* === INPUT FIELDS (Recipient name & contact) === */
+
+.postcard input {
+  width: 100%;
+  height: 44px;
+  border: 1.5px solid #e3e8f1;
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 15px;
+  color: var(--text-dark);
+  background: #fff;
+  transition: all 0.25s ease;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.postcard input::placeholder {
+  color: #9ca3af;
+}
+
+.postcard input:focus {
+  border-color: var(--mint);
+  box-shadow: 0 0 0 3px rgba(108, 208, 208, 0.25);
+  outline: none;
+}
+
+/* Make labels bolder and better aligned */
+.postcard label {
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.postcard-message {
+  width: 100%;
+  min-height: 140px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* === CHECKBOX === */
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 10%;
+  font-size: 14px;
+  color: var(--navy);
+  margin-top: 10px;
+  white-space: nowrap;
+}
+.check input[type='checkbox'] {
+  transform: scale(1);
+  accent-color: var(--mint);
+}
+
+/* === TIER SECTION === */
+.tier-heading {
+  text-align: center;
+  color: var(--navy);
+  margin: 28px 0 10px;
+}
+.tier-select {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 16px;
+  flex-wrap: nowrap;
+}
+.tier-btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 220px;
+  max-width: 260px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #fff, #f9fafb);
+  border: 1px solid rgba(15, 23, 42, 0.06);
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.04);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.tier-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+}
+.tier-btn.active {
+  border: 2px solid var(--mint);
+  box-shadow: 0 18px 44px rgba(31, 45, 90, 0.12);
+}
+.tier-icon {
+  background: linear-gradient(135deg, var(--mint), var(--navy));
+  color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+}
+.tier-meta {
+  display: flex;
+  flex-direction: column;
+}
+.tier-title {
+  font-weight: 700;
+  color: var(--navy);
+  font-size: 15px;
+}
+.tier-price {
+  font-weight: 700;
+  color: var(--coral);
+  margin-top: 2px;
+}
+
+/* === TOOLTIP === */
+.tier-info {
+  position: absolute;
+  bottom: 110%;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  width: 260px;
+  background: rgba(31, 45, 90, 0.97);
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+  line-height: 1.4;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+  z-index: 30;
+}
+.tier-info.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: auto;
+}
+.tier-info svg {
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+/* === TRUST STRIP + BUTTONS === */
+.trust-strip {
+  margin: 18px auto 8px;
+  color: #64748b;
+  font-size: 13px;
+  text-align: center;
+}
+.form-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+.btn {
+  background: linear-gradient(135deg, var(--mint), var(--navy));
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+.btn.ghost {
+  background: transparent;
+  border: 1px solid var(--navy);
+  color: var(--navy);
+}
+.privacy-note {
+  text-align: center;
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 12px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 980px) {
+  .tier-select {
+    flex-wrap: wrap;
+  }
+  .flow-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .postcard-row {
+    grid-template-columns: 1fr;
+  }
+  .hero-copy h1 {
+    font-size: 34px;
+  }
+  .unified-panel {
+    margin: 40px 16px 80px;
+    padding: 24px;
+  }
+}
+/* === FLOW (Numbered Steps Style) === */
+.flow {
+  background: #ffffff;
+  padding: 70px 20px 60px;
+  text-align: center;
+}
+
+.flow-title {
+  font-family: "Poppins", sans-serif;
+  color: var(--navy);
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.flow-steps {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.flow-step {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px 18px;
+  width: 260px;
+  box-shadow: 0 10px 30px rgba(31, 45, 90, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.flow-step:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 44px rgba(31, 45, 90, 0.12);
+}
+
+.step-number {
+  width: 46px;
+  height: 46px;
+  background: linear-gradient(135deg, var(--mint), var(--navy));
+  color: #fff;
+  font-weight: 700;
+  font-size: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 16px rgba(31, 45, 90, 0.15);
+}
+
+.step-content h3 {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.step-content p {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .flow-steps {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .flow-step {
+    width: 90%;
+    max-width: 340px;
+  }
+}
+/* === HEADER === */
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  z-index: 50;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 14px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--navy);
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  margin-right: 8px;
+  border-radius: 8px;
+}
+
+.brand-text {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--navy);
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: var(--navy);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.25s;
+}
+
+.nav-links a:hover {
+  color: var(--mint);
+}
+
+.nav-links .cta {
+  background: linear-gradient(135deg, var(--mint), var(--navy));
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* === FOOTER === */
+.footer {
+  position: relative;
+  background: linear-gradient(135deg, #1f2d5a, #0b1221);
+  color: #fff;
+  padding: 60px 20px 40px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.footer-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.footer-links {
+  margin-top: 16px;
+}
+
+.footer-links a {
+  color: var(--mint);
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* ============================================================
+   PAGE LAYOUT STYLES — Applied to About, FAQ, Terms, Privacy
+   ============================================================ */
+
+.page-container {
+  max-width: 900px;
+  margin: 100px auto;
+  background: #ffffff;
+  padding: 60px 50px;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(31, 45, 90, 0.08);
+  text-align: left;
+  line-height: 1.8;
+}
+
+.page-container h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+  color: var(--navy);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.page-container h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  color: var(--navy);
+  margin-top: 40px;
+  margin-bottom: 10px;
+  border-left: 4px solid var(--mint);
+  padding-left: 12px;
+}
+
+.page-container p {
+  color: #334155;
+  font-size: 16.5px;
+  margin-top: 10px;
+}
+
+.page-intro {
+  font-size: 18px;
+  color: #475569;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.page-quote {
+  margin-top: 50px;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, #6cd0d015, #1f2d5a10);
+  border-left: 4px solid var(--mint);
+  border-radius: 12px;
+  color: var(--navy);
+  font-style: italic;
+  text-align: center;
+  font-size: 17px;
+}
+
+/* Subtle background for non-home pages */
+body {
+  background: linear-gradient(180deg, #f7faff 0%, #f2f5fa 100%);
+}
+.brand-signature {
+  font-family: 'Motterdam', cursive;
+  font-size: 64px;
+  color: #7fd3e0;
+  font-weight: 400;
+  text-align: center;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  line-height: 1.1;
+  text-shadow: 0 1px 8px rgba(127, 211, 224, 0.25);
+}
+
+.hero-copy .brand-signature {
+  display: block;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 92px;
+  color: #f7faff;
+  font-family: 'Motterdam', cursive;
+}
